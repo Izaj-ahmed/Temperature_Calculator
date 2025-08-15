@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Temperature Calculator</title>
+    
+</head>
+<body>
+    <header class="bg-blue-900">
+        <h2 class="p-5 text-center text-white">Temperature Converter</h2>
+    </header>
+    <main class="mt-10 flex justify-center">
+        <section class="p-5 bg-amber-700 w-full max-w-md text-center text-lg rounded-lg">
+            <div>
+                <label for="temperature">Enter Temperature:</label>
+                <input class="bg-white p-2 rounded" type="number" id="temperature">
+            </div>
+
+            <div class="mt-4">
+                <legend>From:</legend>
+                <input type="radio" name="fromUnit" id="fromF" value="F" checked>
+                <label for="fromF">Fahrenheit</label>
+
+                <input type="radio" name="fromUnit" id="fromC" value="C">
+                <label for="fromC">Celsius</label>
+
+                <input type="radio" name="fromUnit" id="fromK" value="K">
+                <label for="fromK">Kelvin</label>
+            </div>
+
+            <div class="mt-4">
+                <legend>To:</legend>
+                <input type="radio" name="toUnit" id="toF" value="F">
+                <label for="toF">Fahrenheit</label>
+
+                <input type="radio" name="toUnit" id="toC" value="C" checked>
+                <label for="toC">Celsius</label>
+
+                <input type="radio" name="toUnit" id="toK" value="K">
+                <label for="toK">Kelvin</label>
+            </div>
+
+            <div class="mt-5">
+                <button id="convertBtn" class="bg-white px-4 py-2 rounded-lg cursor-pointer hover:bg-amber-200">Convert</button>
+            </div>
+
+            <p id="result" class="mt-5 text-xl font-bold text-white"></p>
+        </section>
+    </main>
+    <script src="calculate.js"></script>
+</body>
+</html>
